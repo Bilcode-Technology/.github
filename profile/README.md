@@ -14,7 +14,7 @@
 <table>
   <tr>
     <td width="220" align="center">
-      <img src="./billi.png" width="175" alt="Billi — Mascot Bilcode" />
+      <img src="./billi-2d.png" width="175" alt="Billi — Mascot Bilcode" />
       <br />
       <sub><strong>Billi</strong> · Bilcode Mascot</sub>
     </td>
