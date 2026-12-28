@@ -1,48 +1,51 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Bilcode%20Technology&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Software%20House%20%26%20Digital%20Solutions%20Partner&descAlignY=72" width="100%" />
+<img src="./header.svg" width="100%" alt="Bilcode Technology" />
 
-<!-- Animated Typing Tagline -->
-<a href="https://bilcode.id">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=720&lines=Polyglot+Software+Engineering+%E2%80%94+Any+Language%2C+Any+Scale;Web+%C2%B7+Mobile+%C2%B7+AI+%C2%B7+Cloud+%C2%B7+Business+Automation;End-to-End+Enterprise+%26+Custom+Digital+Solutions" alt="Typing SVG" />
-</a>
+<br />
 
-<p>
-  <a href="https://bilcode.id"><img src="https://img.shields.io/badge/Website-bilcode.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:halo@bilcode.id"><img src="https://img.shields.io/badge/Email-halo%40bilcode.id-0F172A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<a href="https://bilcode.id"><img src="https://img.shields.io/badge/Website-bilcode.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:halo@bilcode.id"><img src="https://img.shields.io/badge/Email-halo%40bilcode.id-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## About Us
-
-**Bilcode Technology** adalah *Software House & Digital Solutions Partner* yang merancang, membangun, dan mengelola sistem digital untuk bisnis, startup, dan institusi — mulai dari aplikasi web, mobile, integrasi AI, hingga infrastruktur cloud.
+<table>
+  <tr>
+    <td width="220" align="center">
+      <img src="./billi.png" width="175" alt="Billi — Mascot Bilcode" />
+      <br />
+      <sub><strong>Billi</strong> · Bilcode Mascot</sub>
+    </td>
+    <td>
+      <h3>About Bilcode Technology</h3>
+      <p>
+        <strong>Bilcode Technology</strong> adalah <em>Software House &amp; Digital Solutions Partner</em> yang merancang, membangun, dan mengelola sistem digital untuk bisnis, startup, dan institusi — mulai dari aplikasi web, mobile, integrasi AI, hingga infrastruktur cloud.
+      </p>
+      <ul>
+        <li><strong>Web &amp; Enterprise Systems</strong> — Custom SaaS, ERP/CRM, dashboard internal, portal klien, payment gateway, &amp; API berskala besar.</li>
+        <li><strong>Mobile Applications</strong> — Aplikasi Android &amp; iOS (native maupun cross-platform) untuk kebutuhan operasional maupun publik.</li>
+        <li><strong>AI &amp; Business Automation</strong> — Integrasi LLM, document &amp; data processing, otomasi workflow, &amp; analitik bisnis.</li>
+        <li><strong>Cloud, DevOps &amp; Infrastructure</strong> — Provisioning server, containerization, CI/CD, high-availability, &amp; hardening keamanan.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## What We Build
+## Tech Stack (All-Language Engineering)
 
-- **Web & Enterprise Systems** — Custom SaaS, ERP/CRM, internal dashboard, portal klien, integrasi payment gateway, dan API berskala besar.
-- **Mobile Applications** — Aplikasi Android & iOS (native maupun cross-platform) untuk kebutuhan operasional maupun publik.
-- **AI & Business Automation** — Integrasi LLM, document & data processing, otomasi workflow, dan analitik bisnis.
-- **Cloud, DevOps & Infrastructure** — Provisioning server, containerization, CI/CD, high-availability setup, dan hardening keamanan.
-
----
-
-## Polyglot Tech Stack
-
-> **Multi-Language & Framework Agnostic** — Tim kami fleksibel membangun maupun melanjutkan sistem di **berbagai bahasa pemrograman dan ekosistem** sesuai kebutuhan proyek dan arsitektur klien.
+> **Fleksibel di Semua Bahasa Pemrograman** — Tim kami siap membangun maupun melanjutkan pengembangan sistem di berbagai bahasa pemrograman dan ekosistem sesuai kebutuhan arsitektur klien.
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,php,go,rust,java,cs,cpp,dart,swift,kotlin" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,php,go,rust,java,cs,cpp,dart,swift,kotlin" alt="Languages" />
   <br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs,fastapi,flutter,docker,mysql,postgres,redis,gcp,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs,fastapi,flutter,docker,mysql,postgres,redis,gcp,cloudflare" alt="Frameworks & Cloud" />
 </div>
 
-- **Languages:** TypeScript, JavaScript, Python, PHP, Go, Rust, Java, C#, C/C++, Dart, Swift, Kotlin, SQL, Bash, dan bahasa lainnya sesuai kebutuhan sistem.
+- **Languages:** TypeScript, JavaScript, Python, PHP, Go, Rust, Java, C#, C/C++, Dart, Swift, Kotlin, SQL, Bash, dan bahasa lainnya sesuai kebutuhan proyek.
 - **Frameworks & Platforms:** Next.js, React, Vue, Laravel, Express/NestJS, FastAPI/Django, Spring Boot, .NET, Flutter, React Native.
 - **Data & Infrastructure:** MySQL, PostgreSQL, MongoDB, Redis, Docker, Nginx, Linux VPS, Cloudflare, Google Cloud, AWS.
 
@@ -61,7 +64,6 @@
 **Let's Build Something Impactful Together**  
 🌐 [bilcode.id](https://bilcode.id) · 📩 [halo@bilcode.id](mailto:halo@bilcode.id)
 
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=110&section=footer" width="100%" />
+<img src="./footer.svg" width="100%" alt="Bilcode Technology Footer" />
 
 </div>
